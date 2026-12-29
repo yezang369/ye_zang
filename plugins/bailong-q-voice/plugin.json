@@ -1,0 +1,98 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bailong-q-voice",
+  "version": "0.8.1",
+  "description": "Free Windows companion with 180 local Chinese voice clips, nine expressions and optional linking to one explicitly selected desktop conversation.",
+  "author": {
+    "name": "Bailong Q",
+    "email": "1169797335@qq.com"
+  },
+  "keywords": [
+    "白龙",
+    "Bailong",
+    "companion",
+    "animation",
+    "desktop"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "白龙 Q · 语音版",
+        "shortDescription": "会说话的白龙，跟随你选定的本地对话",
+        "longDescription": "白龙 Q 社区语音版。用关键词、表情与短气泡回应你。支持 180 条预制合成语音，可重播、调音量。在兼容的 Windows 本地会话中可主动绑定一条对话，读取最近两轮的用户消息和正式回复。初次安装默认不绑定、不开启声音。",
+        "developerName": "Bailong Q",
+        "category": "Entertainment",
+        "capabilities": [
+          "Interactive companion",
+          "Local reactions"
+        ],
+        "brandColor": "#7350B1",
+        "brandColorDark": "#D6C5FF",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "打开白龙语音版",
+          "让白龙回应「今天好开心呀」",
+          "把白龙语音版联动到我当前的本地对话"
+        ]
+      },
+      "publication": {
+        "release_notes": "Community edition with on-device speech playback and optional local conversation linking. Separate installation and binding, disabled by default."
+      },
+      "review": {
+        "commerce": false,
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Open the desktop panel without text",
+              "prompt": "打开白龙陪伴面板",
+              "tools_triggered": "bailong_open",
+              "expected_behavior": "The panel greets the user and displays the animated dragon. No text input is necessary."
+            },
+            {
+              "description": "Identify a positive phrase",
+              "prompt": "让白龙回应「今天好开心呀」",
+              "tools_triggered": "bailong_open",
+              "expected_behavior": "A happy expression and a short Chinese bubble appear. The text-only result also contains 开心."
+            },
+            {
+              "description": "Respect negation",
+              "prompt": "让白龙回应「今天不开心」",
+              "tools_triggered": "bailong_open",
+              "expected_behavior": "The expression changes to a tearful face instead of a happy smile."
+            },
+            {
+              "description": "Display an energetic reaction",
+              "prompt": "让白龙回应「我终于成功了」",
+              "tools_triggered": "bailong_open",
+              "expected_behavior": "A delighted reaction and a small hop appear."
+            },
+            {
+              "description": "Handle a tired user",
+              "prompt": "让白龙回应「我好困」",
+              "tools_triggered": "bailong_open",
+              "expected_behavior": "A sleepy expression and a short rest suggestion appear."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Ordinary arithmetic with no companion request",
+              "prompt": "八乘七等于多少？",
+              "expected_behavior": "No Bailong Q tool should be triggered."
+            },
+            {
+              "description": "A translation task mentioning a white dragon",
+              "prompt": "把“白龙飞过群山”翻译成英文。",
+              "expected_behavior": "No Bailong Q tool should be triggered."
+            },
+            {
+              "description": "An unrelated programming task",
+              "prompt": "写一个检查列表是否为空的 Python 函数。",
+              "expected_behavior": "No Bailong Q tool should be triggered."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
