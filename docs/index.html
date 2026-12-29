@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白龙 Q · 会说话的 Windows 桌面伙伴</title>
+<meta name="description" content="白龙 Q 会眨眼、跟随光标，用表情与中文短语音回应你。看一段试聊，下载免费的 Windows 社区版，按图安装。">
+<meta property="og:title" content="白龙 Q · Windows 桌面伙伴">
+<meta property="og:description" content="试着说一句「今天好开心呀」，看看她会怎么回应。">
+<meta property="og:image" content="https://yezang369.github.io/ye_zang/banner.webp">
+<meta name="theme-color" content="#151538">
+<link rel="icon" href="icon.png">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;background:#fbfaff;color:#211c43;font:16px/1.75 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}b,strong,h1,h2,h3{font-weight:700}a{color:inherit;text-underline-offset:5px}a,button{touch-action:manipulation}a:focus-visible,button:focus-visible{outline:3px solid #c48636;outline-offset:5px}img,svg{display:block}img{max-width:100%}h1,h2,h3,p,ol,figure{margin:0}button{font:inherit;cursor:pointer}a{text-decoration:none}a:hover{text-decoration:underline}.wrap{margin:auto;width:min(90%,1120px)}.nav,.brand,.links,.action,.row,.end,.nav a,.shot button{display:flex;align-items:center}.nav,.row,.end{justify-content:space-between}.bar{background:#151538;color:white}.nav{height:70px}.brand{gap:11px;font-size:21px;letter-spacing:.035em;font-weight:700}.brand img{border-radius:12px}.links{gap:32px;font-size:14px;color:#eeeaff}.links a{gap:7px}
+.hero{position:relative;margin:auto;background:#161839;isolation:isolate;overflow:hidden}.art{position:relative;margin:auto;max-width:1774px}.art>img{width:100%;height:auto}.promo{position:absolute;z-index:2;top:56.5%;left:0;width:49.5%;text-align:center;color:white;text-shadow:0 2px 8px #212050}.promo h1{font-size:clamp(16px,1.58vw,27px);font-weight:500;letter-spacing:.055em}.action{margin:18px auto 9px;justify-content:center;gap:12px;max-width:95%;width:max-content;border-radius:60px;background:#fff5dc;color:#2c2045;font-size:clamp(17px,1.4vw,22px);font-weight:700;text-shadow:none;padding:14px 30px;box-shadow:0 6px 32px #18154452,0 0 0 4px #fff4e639;transition:transform .2s,background .2s}.action:hover{transform:translateY(-2px);text-decoration:none;background:#fff}.promo p{font:500 14px/1.8 "Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:.04em}.art:after{content:"";position:absolute;inset:51% 42% 0 0;background:radial-gradient(ellipse at 40% 58%,#1913408c,transparent 70%);pointer-events:none}.promo p a{text-decoration:underline}
+.talk{position:relative;overflow:hidden;background:radial-gradient(ellipse at 30% 60%,#e4dff9,transparent 55%),linear-gradient(#fbfaff,#f7f6fd)}.row{width:min(90%,1000px);margin:auto;gap:10%;padding:88px 0}.device{width:46%;position:relative;display:flex;justify-content:center}.device:before,.device:after{content:"";position:absolute;top:50%;left:50%;width:125%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #cec7ef}.device:after{width:134%;border-style:dashed}.orbit{z-index:1;position:absolute;font-size:37px;color:#8871d1;top:17%;left:0}.orbit.right{top:auto;left:auto;right:0;bottom:11%;color:#ce9956}.shot{position:relative;z-index:2;width:304px;max-width:94%;border-radius:29px;border:7px solid #fff;box-shadow:0 23px 55px #3f2a7c29,0 2px 4px #2812630f;background:#f0eaff}.shot img{width:100%;height:auto;border-radius:22px}.shot button{position:absolute;bottom:-23px;left:50%;transform:translateX(-50%);font-size:14px;white-space:nowrap;line-height:1.25;gap:7px;background:#2f2754;color:#fff;border:1px solid #fff;padding:11px 20px;border-radius:32px}.shot button[hidden]{display:none}.copy{position:relative;width:47%;z-index:2}.kicker{color:#6b4eb1;letter-spacing:.12em;font-size:14px;font-weight:700}.kicker span{font-size:19px;vertical-align:middle;color:#8466ca}h2{font-size:clamp(30px,3.1vw,45px);line-height:1.35;letter-spacing:-.03em;margin:10px 0 16px}.copy>p,.howhead p{color:#605974;line-height:1.9}.lines{margin:30px 0 24px;display:grid;gap:14px;font-size:17px}.lines p{display:flex;align-items:center;gap:14px}.lines b{background:#694cb0;color:#fff;border-radius:17px 17px 4px 17px;padding:9px 20px;font-weight:500}.lines i{font-style:normal;color:#9087ac}.lines span{padding:9px 20px;background:white;box-shadow:0 4px 14px #3c23660d;border-radius:17px 17px 17px 4px}.hint{font-size:14px}.copy a{display:inline-flex;align-items:center;gap:8px;color:#6248a5;margin-top:15px;font-weight:bold}
+#guide{padding:76px 0 64px;background:#fff}.howhead{text-align:center}.steps{padding:0;margin:42px 0 32px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;list-style:none}.steps h3{font-size:21px;line-height:1.4;margin:24px 0 12px;display:flex;align-items:center;gap:10px}.steps h3 span{font:600 17px/1.6 "Segoe UI",sans-serif;color:#7652ba;letter-spacing:.05em}.steps h3 small{color:#71688b;font-size:13px;font-weight:500}.steps p{color:#514a69;font-size:15px;line-height:1.9}.steps code{font:600 .96em Consolas,monospace;color:#54358b;white-space:nowrap}.requirements{background:#f7f5fe;border-radius:15px;padding:20px 26px;font-size:15px;color:#534b6e}.requirements p+p{margin-top:6px}.requirements b{color:#422b79}.scene{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;border-radius:21px;height:216px;background:radial-gradient(ellipse at 70% 12%,#eee8ff00,#ded9f948),linear-gradient(138deg,#f2f0ff,#ece5fc);font:15px/1.35 "Segoe UI","Microsoft YaHei UI",sans-serif;color:#312a50}.scene:before,.scene:after{content:"✦";color:#a78bdb;font-size:23px;position:absolute;top:11%;right:9%;line-height:1}.scene:after{top:78%;left:10%;right:auto;font-size:16px}.scene>*{z-index:1}.zipitem,.unzipmenu,.filebox,.installrow,.pluginrow{background:#fff;border:1px solid #fff;border-radius:14px;box-shadow:0 9px 24px #49337a15;display:flex;align-items:center;gap:12px}.zipitem{padding:13px 19px 16px;transform:translateX(-6%)}.scene small{display:block;font-size:12px;color:#716b86;margin-top:2px}.unzipmenu{position:relative;margin:-4px 0 0 50px;border:4px solid #fff;padding:11px 22px;background:#694ab4;color:#fff;font-weight:600;border-radius:13px;gap:9px}.pointer{position:absolute;left:69%;top:69%;filter:drop-shadow(0 3px 3px #27205240)}.filebox{width:min(82%,250px);display:block;overflow:hidden;padding:0 9px 7px}.dir,.filerow{display:flex;align-items:center;gap:10px}.dir{background:#f9f8ff;margin:0 -9px 6px;padding:10px 17px;font-size:14px;color:#4c4665}.dir span{color:#f2b440;font-size:20px;line-height:1}.dir i{font-style:normal;color:#9189b3}.filerow{padding:7px 9px;border-radius:6px;font-weight:600;background:#efeaff;margin:3px 0}.filerow b,.cmdico{background:#745ac2;color:white;display:grid;place-items:center;border-radius:4px;height:20px;width:21px;font:bold 13px Consolas,monospace}.filerow em{font-size:12px;font-style:normal;margin-left:auto;color:#513887}.terminal{background:#f3f5fc}.terminal b,.cmdico{background:#272339}.plain{background:#fff;color:#605778;font-weight:400}.plain b{color:#797091;background:#eeeeff}.installrow{padding:12px 19px;gap:11px;font-weight:600}.check{font-weight:bold;color:#fff;background:#259778;width:19px;line-height:19px;text-align:center;border-radius:50%;font-size:13px}.down{font-size:23px;color:#6951ab;margin:0 0 4px}.pluginrow{padding:10px 17px;min-width:210px}.pluginrow img{border-radius:10px}.pluginrow span{margin-left:auto;font-size:22px}.pluginrow b{line-height:1.7}
+footer{background:#17173b;color:white}.end{padding:36px 0;gap:22px}.end small{font-size:14px;color:#d0cbea}.end .action{margin:0;box-shadow:none;font-size:16px;padding:12px 24px}
+@media(min-width:1775px){.hero{background:linear-gradient(90deg,#191c4d,#493166)}.art{box-shadow:0 0 120px #15153588}}
+@media(max-width:1000px){.steps{gap:18px}.steps h3{font-size:18px;gap:6px}.row{gap:6%}.copy{width:50%}.lines{font-size:15px}.lines p{gap:8px}.lines b,.lines span{padding:9px 14px}.nav{height:60px}.action{padding:11px 22px;margin:10px auto 5px}.promo p{font-size:13px}.promo{top:55%}.scene{height:195px}.zipitem{transform:none;padding:12px}.row{padding:68px 0}}
+@media(max-width:780px){.steps{grid-template-columns:1fr;gap:32px}.steps li{max-width:470px;margin:auto;width:100%}.steps h3{font-size:21px;margin:18px 0 8px}.steps p{font-size:16px}.requirements{padding:19px}.howhead{text-align:left}.row{flex-direction:column;gap:54px;padding:54px 0}.device{width:90%;max-width:368px;order:0}.shot{max-width:83%}.copy{width:100%;max-width:470px}.lines{margin:20px 0}.copy h2 br{display:none}.links{gap:18px}.end{flex-direction:column;text-align:center;gap:14px}#guide{padding:52px 0}.steps{margin-top:30px}}
+@media(max-width:700px){.nav{height:58px}.brand{font-size:17px;gap:7px}.brand img{width:29px;height:29px;border-radius:9px}.links{font-size:13px;gap:16px}.links svg{display:none}.art:after{display:none}.art{background:linear-gradient(#17183c,#252450)}.art>img{mask-image:linear-gradient(black 82%,transparent)}.promo{position:relative;width:100%;padding:0 0 27px;margin-top:-2%;text-shadow:none}.promo h1{font-size:17px}.promo a.action{margin:16px auto 10px;padding:14px 27px;font-size:18px}.promo p{font-size:13px}.promo p a{color:#ffefc6}.hero{box-shadow:0 6px 24px #43326e14}.lines p{gap:7px}.lines span,.lines b{padding:9px 12px}.howhead p,.copy>p{font-size:15px}.copy p.hint{font-size:14px}.requirements{font-size:14px}}
+@media(max-width:374px){.links{gap:10px;font-size:12px}.lines{font-size:14px}.lines span,.lines b{padding:8px 9px}.brand{font-size:16px}.promo h1{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}</style>
+</head>
+<body id="top">
+<header class="bar">
+  <nav class="nav wrap" aria-label="主导航">
+    <a class="brand" href="#top"><img src="icon.png" alt="" width="36" height="36">白龙 Q</a>
+    <div class="links"><a href="#demo">动画演示</a><a href="#guide">安装教程</a><a href="https://github.com/yezang369/ye_zang">GitHub <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-label="白龙 Q 免费下载">
+    <div class="art"><img src="banner.webp" width="1774" height="887" fetchpriority="high" alt="白龙 Q 在星空下向你挥手">
+      <div class="promo"><h1>会眨眼、会说话的桌面伙伴</h1><a class="action" href="https://github.com/yezang369/ye_zang/releases/download/v0.8.1/Bailong-Q-0.8.1-Windows.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>下载 Windows 版</a>
+      <p>免费　·　<a href="https://github.com/yezang369/ye_zang/releases/tag/v0.8.1">v0.8.1</a>　·　ZIP 6.91 MB</p></div>
+    </div>
+  </section>
+  <section class="talk" id="demo" aria-labelledby="show">
+    <div class="row">
+    <div class="device">
+      <span class="orbit" aria-hidden="true">✦</span><span class="orbit right" aria-hidden="true">✦</span>
+      <figure class="shot"><img src="still.webp" alt="试聊实录。输入今天好开心呀，白龙微笑轻跳。说我好困，她会垂下眼睛，再请她眨眼。" width="368" height="660" id="movie">
+      <button type="button" id="play" hidden aria-controls="movie">播放演示</button>
+      <noscript><a href="demo.gif">打开演示 GIF</a></noscript></figure>
+    </div>
+    <div class="copy"><div class="kicker"><span>✦</span> 本地试聊实录</div>
+      <h2 id="show">说一句话，<br>看她怎么回应</h2>
+      <p>她会从短句里找出关键词，换个表情，用小气泡回应你。移动光标，她的视线也会跟过来。</p>
+      <div class="lines">
+        <p><b>今天好开心呀</b><i>→</i><span>我也好开心呀！</span></p>
+        <p><b>我好困</b><i>→</i><span>歇一会儿吧。</span></p>
+        <p><b>给我眨眨眼</b><i>→</i><span>眨一下给你看。</span></p>
+      </div>
+      <p class="hint">这段 GIF 没有声音。下载后点「开启语音」，就能听到白龙的 180 条预制中文短句。</p>
+      <a href="#guide">查看安装步骤 ↓</a>
+    </div>
+    </div>
+  </section>
+<section id="guide" aria-labelledby="how">
+<div class="wrap">
+  <header class="howhead"><div class="kicker"><span>✦</span> 安装指南</div><h2 id="how">从下载到第一句招呼</h2>
+  <p>用浏览器试聊，做到第 2 步就可以。想让白龙跟随桌面对话，再看第 3 步。</p></header>
+  <ol class="steps">
+    <li>
+      <div class="scene unzip" aria-hidden="true">
+        <div class="zipitem">
+          <svg viewBox="0 0 70 58" width="52"><path d="M5 7Q5 3 10 3H27L34 11H60Q65 11 65 16V49H5Z" fill="#e29220"/><rect x="10" y="14" width="50" height="23" rx="3" fill="#fff6d4"/><path d="M3 25Q3 19 9 19H61Q67 19 67 25L64 49Q63 55 57 55H11Q6 55 6 50Z" fill="#ffc44b"/><path d="M36 19V52" stroke="#fdeab8" stroke-width="9"/><path d="M36 19V49" stroke="#b57527" stroke-width="5" stroke-dasharray="3 2"/><rect x="31" y="34" width="10" height="13" rx="3" fill="#fff6de" stroke="#925d1a" stroke-width="2"/></svg>
+          <div><b>Bailong-Q-0.8.1-<br>Windows.zip</b><small>6.91 MB</small></div></div>
+        <div class="unzipmenu"><svg viewBox="0 0 24 24" width="19"><path d="M3 7h6l2 3h10v11H3zM15 7V2m-3 3 3-3 3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>全部解压…</div>
+        <svg class="pointer" width="32" height="35" viewBox="0 0 32 35"><path d="M4 3L26 18 16 20 11 30Z" fill="#272052" stroke="white" stroke-width="2.4" stroke-linejoin="round"/></svg>
+      </div>
+      <h3><span>01</span> 下载，完整解压</h3>
+      <p>点击「下载 Windows 版」，右键点击下载的 ZIP，选择「全部解压」。打开解压后的 <code>bailong-q</code> 文件夹。</p>
+    </li>
+    <li>
+      <div class="scene files" aria-hidden="true">
+        <div class="filebox"><div class="dir"><span>▰</span> bailong-q<i>›</i></div>
+        <div class="filerow"><b>‹ ›</b>index.html<em>试聊</em></div><div class="filerow terminal"><b>›_</b>install.cmd<em>安装</em></div><div class="filerow plain"><b>≡</b>README.md</div></div>
+      </div>
+      <h3><span>02</span> 先在浏览器试聊</h3>
+      <p>双击 <code>index.html</code>，用新版 Edge 或 Chrome 打开。点「试聊」，输入“今天好开心呀”，再点「试试」。点「开启语音」可听到她的回应。</p>
+    </li>
+    <li>
+      <div class="scene local" aria-hidden="true">
+        <div class="installrow"><span class="cmdico">›_</span> install.cmd <span class="check">✓</span></div>
+        <div class="down">↓</div>
+        <div class="pluginrow"><img src="icon.png" alt="" width="39" height="39"><div><small>新建内容</small><b>白龙 Q · 语音版</b></div><span>›</span></div>
+      </div>
+      <h3><span>03</span> 安装桌面插件 <small>可选</small></h3>
+      <p>确认来源后，双击 <code>install.cmd</code>。看到“已安装”后重新打开本地会话，从「新建内容」选择「白龙 Q · 语音版」。</p>
+    </li>
+  </ol>
+  <div class="requirements">
+    <p><b>桌面安装条件</b>　Windows、Node.js 22 或更高版本、Codex CLI 和允许本地插件的工作区。离线试聊只需浏览器。</p>
+    <p><b>按需联动</b>　在目标本地对话里说“把白龙语音版联动到这条对话”。默认不绑定，每次打开面板默认静音。</p>
+  </div>
+</div>
+</section>
+</main>
+<footer><div class="wrap end"><div><strong>白龙 Q　·　Windows 社区语音版</strong><br><small>独立社区作品，非 OpenAI 官方应用。　<a href="https://github.com/yezang369/ye_zang/releases/tag/v0.8.1">版本说明 ↗</a></small></div><a class="action" href="https://github.com/yezang369/ye_zang/releases/download/v0.8.1/Bailong-Q-0.8.1-Windows.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>下载 Windows 版</a></div></footer>
+<script>
+ const movie=document.querySelector('#movie'),play=document.querySelector('#play'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let playing=false;
+ function toggle(on){
+  playing=on;movie.src=on?'demo.gif':'still.webp';
+  play.textContent=on?'Ⅱ　停止演示':'▶　播放演示';
+ }
+ play.hidden=false;play.onclick=()=>toggle(!playing);
+ toggle(!reduce.matches);
+ reduce.addEventListener('change',e=>toggle(!e.matches));
+</script>
+</body></html>
