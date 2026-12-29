@@ -1,14 +1,28 @@
+<p align="center">
+  <a href="https://yezang369.github.io/ye_zang/"><img src="https://raw.githubusercontent.com/yezang369/ye_zang/main/docs/banner.webp" alt="白龙 Q · Windows 桌面伙伴" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yezang369/ye_zang/releases/download/v0.8.1/Bailong-Q-0.8.1-Windows.zip"><img src="https://raw.githubusercontent.com/yezang369/ye_zang/main/docs/download.png" alt="下载 Windows 版 ZIP · 6.91 MB" width="316"></a>
+</p>
+
+<p align="center"><a href="https://yezang369.github.io/ye_zang/">产品主页</a>　·　<a href="https://yezang369.github.io/ye_zang/#demo">动画演示</a>　·　<a href="https://yezang369.github.io/ye_zang/#guide">图文安装教程</a></p>
+
 # 白龙 Q · Bailong Q
 
 **0.8.1　Windows 社区语音版**　·　中文气泡　·　180 条本地语音　·　可选的单对话联动
 
-<img src="preview.png" width="340" alt="白龙 Q 以开心表情和带有语音播放按钮的气泡回应一句中文">
-
 试试说“今天好开心呀”，再试“今天开心不起来”。白龙会提取至多两个关键词，切换表情，给出一句简短回应。移动鼠标让她看向你，也可以手动眨眼、轻跳、切换全身与近景。
+
+<p align="center"><a href="https://yezang369.github.io/ye_zang/#demo"><img src="https://raw.githubusercontent.com/yezang369/ye_zang/main/docs/demo.gif" width="316" alt="白龙 Q 的真实试聊动画，从开心、困倦到眨眼"></a></p>
+
+## 图文安装教程
+
+<p align="center"><a href="https://yezang369.github.io/ye_zang/#guide"><img src="https://raw.githubusercontent.com/yezang369/ye_zang/main/docs/install.png" alt="下载 ZIP 后完整解压。打开 index.html 试聊。可选桌面安装需要在兼容的 Windows 环境中运行 install.cmd。" width="100%"></a></p>
 
 ## 先听一句
 
-1. 从 Releases 下载 **Bailong-Q-0.8.1-Windows.zip**，完整解压到本机。
+1. 下载 [**Bailong-Q-0.8.1-Windows.zip**](https://github.com/yezang369/ye_zang/releases/download/v0.8.1/Bailong-Q-0.8.1-Windows.zip)，完整解压到本机。
 2. 用支持 WebGL 和 Web Audio 的浏览器打开 **index.html**。如未自动跳转，打开 `plugins/bailong-q-voice/assets/panel.html`。
 3. 点「试聊」，输入一句话。点「重播」只听一次，或点「开启语音」让新气泡自动播放。右上角偏好可调音量。每次打开默认静音。
 
