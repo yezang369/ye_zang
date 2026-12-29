@@ -1,0 +1,20 @@
+{
+  "name": "bailong-voice-community",
+  "interface": {
+    "displayName": "白龙 Q · 社区语音版"
+  },
+  "plugins": [
+    {
+      "name": "bailong-q-voice",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bailong-q-voice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Entertainment"
+    }
+  ]
+}
